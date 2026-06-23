@@ -51,9 +51,9 @@ export default async function decorate(block) {
   canvas.style.height = `${H}px`;
 
   // eslint-disable-next-line import/no-unresolved
-  const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.169/build/three.module.js');
+  const THREE = await import('three');
   // eslint-disable-next-line import/no-unresolved
-  const { OrbitControls } = await import('https://cdn.jsdelivr.net/npm/three@0.169/examples/jsm/controls/OrbitControls.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));

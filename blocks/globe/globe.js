@@ -128,9 +128,9 @@ export default async function decorate(block) {
   canvas.style.height = `${H}px`;
 
   // eslint-disable-next-line import/no-unresolved
-  const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.169/build/three.module.js');
+  const THREE = await import('three');
   // eslint-disable-next-line import/no-unresolved
-  const { OrbitControls } = await import('https://cdn.jsdelivr.net/npm/three@0.169/examples/jsm/controls/OrbitControls.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -176,7 +176,7 @@ export default async function decorate(block) {
 
   // Try to load earth texture, fallback to solid material
   let globeMat;
-  const textureUrl = 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Blue_Marble_2002.png/1024px-Blue_Marble_2002.png';
+  const textureUrl = 'https://raw.githubusercontent.com/mrdoob/three.js/r169/examples/textures/land_ocean_ice_cloud_2048.jpg';
   const loader = new THREE.TextureLoader();
   const earthTex = await new Promise((resolve) => {
     loader.load(textureUrl, resolve, undefined, () => resolve(null));
