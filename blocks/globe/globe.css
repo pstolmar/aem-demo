@@ -1,0 +1,98 @@
+.globe {
+  background: linear-gradient(to bottom, #020408 0%, #0a0d18 100%);
+  border-radius: 12px;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.globe .globe-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.globe .globe-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.globe .globe-canvas {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.globe .globe-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: linear-gradient(to top, rgb(2 4 8 / 85%) 0%, transparent 100%);
+  border-radius: 0 0 8px 8px;
+  pointer-events: none;
+}
+
+.globe .globe-year-display {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fbbf24;
+  text-shadow: 0 0 20px rgb(251 191 36 / 50%);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.globe .globe-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  pointer-events: all;
+}
+
+.globe .globe-btn {
+  background: rgb(255 255 255 / 15%);
+  border: 1px solid rgb(255 255 255 / 30%);
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.globe .globe-btn:hover {
+  background: rgb(255 255 255 / 25%);
+}
+
+.globe .globe-slider {
+  flex: 1;
+  height: 4px;
+  accent-color: #fbbf24;
+}
+
+.globe .globe-year-label {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  min-width: 36px;
+}
+
+.globe .globe-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.globe .globe-legend-bar {
+  height: 8px;
+  flex: 1;
+  border-radius: 4px;
+}

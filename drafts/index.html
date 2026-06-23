@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visualization Dashboard</title>
+</head>
+<body>
+<header></header>
+<main>
+  <div>
+    <h1>Visualization Dashboard</h1>
+    <p>Interactive data visualizations built with AEM Edge Delivery Services custom blocks. All visualizations are configurable via block table parameters.</p>
+  </div>
+  <div>
+    <h2>Technology Ecosystem (2D Force Network)</h2>
+    <p>A force-directed graph showing relationships between programming languages, frameworks, databases, cloud providers, and tools. Drag nodes, zoom in/out, hover for details.</p>
+    <div class="chart-2d block" data-block-name="chart-2d" data-block-status="loading">
+      <div><div>type</div><div>force</div></div>
+      <div><div>title</div><div>Technology Ecosystem Map</div></div>
+    </div>
+  </div>
+  <div>
+    <h2>Continental Land Area (3D Bar Chart)</h2>
+    <p>A 3D bar chart comparing continents by land area and percentage of total Earth land. Use mouse to orbit, zoom, and inspect. The chart auto-rotates until you interact.</p>
+    <div class="chart-3d block" data-block-name="chart-3d" data-block-status="loading">
+      <div><div>type</div><div>bar</div></div>
+      <div><div>title</div><div>Continental Land Area Comparison</div></div>
+    </div>
+  </div>
+  <div>
+    <h2>Architecture Data Flow (Animated)</h2>
+    <p>A real-time animated visualization of a typical web architecture — clients, CDN, edge servers, APIs, databases, caches, and queues with particle streams showing data flow.</p>
+    <div class="chart-animated block" data-block-name="chart-animated" data-block-status="loading">
+      <div><div>type</div><div>flow</div></div>
+      <div><div>title</div><div>Architecture Data Flow</div></div>
+      <div><div>speed</div><div>1</div></div>
+    </div>
+  </div>
+  <div>
+    <h2>World Population 1920-2020 (3D Globe)</h2>
+    <p>Explore a century of population growth across 50 major cities. Hit play to watch the world urbanize in real time. Drag to spin the globe, scroll to zoom.</p>
+    <div class="globe block" data-block-name="globe" data-block-status="loading">
+      <div><div>year-start</div><div>1920</div></div>
+      <div><div>year-end</div><div>2020</div></div>
+      <div><div>auto-spin</div><div>true</div></div>
+    </div>
+  </div>
+</main>
+<footer></footer>
+</body>
+</html>

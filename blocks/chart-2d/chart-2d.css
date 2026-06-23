@@ -1,0 +1,66 @@
+.chart-2d {
+  position: relative;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 100%);
+  border-radius: 12px;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.chart-2d .chart-2d-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 16px;
+  letter-spacing: 0.025em;
+}
+
+.chart-2d .chart-2d-container {
+  width: 100%;
+  cursor: grab;
+}
+
+.chart-2d .chart-2d-container:active {
+  cursor: grabbing;
+}
+
+.chart-2d .chart-2d-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-2d .chart-2d-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.chart-2d .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.chart-2d .legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.chart-2d .chart-2d-tooltip {
+  position: absolute;
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 10;
+  white-space: nowrap;
+}

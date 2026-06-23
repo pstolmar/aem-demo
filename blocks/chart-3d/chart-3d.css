@@ -1,0 +1,46 @@
+.chart-3d {
+  background: linear-gradient(135deg, #0f1117 0%, #1a1f35 100%);
+  border-radius: 12px;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.chart-3d .chart-3d-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 16px;
+}
+
+.chart-3d .chart-3d-canvas-wrapper {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.chart-3d .chart-3d-canvas {
+  display: block;
+  width: 100%;
+  touch-action: none;
+}
+
+.chart-3d .chart-3d-legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.chart-3d .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.chart-3d .legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}

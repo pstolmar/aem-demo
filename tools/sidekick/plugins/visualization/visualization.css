@@ -1,0 +1,113 @@
+.viz-plugin-panel {
+  font-family: sans-serif;
+  padding: 16px;
+  background: #1a1f35;
+  color: #e2e8f0;
+  border-radius: 8px;
+  max-width: 360px;
+}
+
+.viz-plugin-panel h3 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+  color: #fff;
+}
+
+.viz-plugin-panel .step {
+  display: none;
+}
+
+.viz-plugin-panel .step.active {
+  display: block;
+}
+
+.viz-type-card {
+  cursor: pointer;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.viz-type-card:hover {
+  border-color: #4a90e2;
+  background: #1e2844;
+}
+
+.viz-type-card.selected {
+  border-color: #4a90e2;
+  background: #1e2844;
+}
+
+.viz-type-card strong {
+  font-size: 0.875rem;
+}
+
+.viz-type-card p {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin: 4px 0 0;
+}
+
+.dataset-item {
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  border: 1px solid #334155;
+  margin-bottom: 6px;
+}
+
+.dataset-item:hover {
+  background: #1e2844;
+}
+
+.dataset-item.selected {
+  border-color: #4a90e2;
+  background: #1e2844;
+}
+
+.viz-markup {
+  font-family: monospace;
+  font-size: 0.75rem;
+  background: #0f1117;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 10px;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+.viz-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+.viz-btn:hover {
+  background: #357abd;
+}
+
+.viz-btn.secondary {
+  background: #334155;
+}
+
+.viz-data-url {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  background: #0f1117;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  color: #e2e8f0;
+  font-size: 0.8rem;
+  margin-top: 8px;
+}
